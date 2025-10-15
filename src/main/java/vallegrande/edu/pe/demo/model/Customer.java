@@ -39,7 +39,7 @@ public class Customer {
     @Column(name = "birthdate", columnDefinition = "DATE")
     private LocalDate birthDate; 
 
-    // Mantenemos la corrección CHAR(1)
+    // Mantenemos la corrección ChHAR(1)
     @Column(name = "status", length = 1, nullable = false, columnDefinition = "char(1)") 
     private String status; 
 }
